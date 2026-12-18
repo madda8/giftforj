@@ -52,3 +52,34 @@ button:hover {
   font-weight: normal;
   box-shadow: 0 4px 12px rgba(89, 61, 58, 0.1);
 }
+
+@media (max-width: 600px) {
+  body {
+    padding: 70px 20px;
+  }
+
+  h1 {
+    font-size: 32px;
+    line-height: 1.4;
+    margin-bottom: 25px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    align-items: center;
+    margin: 45px 0;
+  }
+
+  button {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  #dateResult {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 400px;
+    font-size: 22px;
+    padding: 25px 20px;
+  }
+}
