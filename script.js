@@ -37,15 +37,29 @@ let outingIdeas = [
   "Pickleball"
 ];
 
+let cozyIdeasCopy = [...cozyIdeas];
+let outingIdeasCopy = [...outingIdeas];
+
 function showCozyDate() {
-  let randomIndex = Math.floor(Math.random() * cozyIdeas.length);
-  let chosenDate = cozyIdeas[randomIndex];
+  if cozyIdeasCopy.length == 0 {
+    cozyIdeasCopy = cozyIdeas;
+  }
+  
+  let randomIndex = Math.floor(Math.random() * cozyIdeasCopy.length);
+  let chosenDate = cozyIdeasCopy[randomIndex];
+  cozyIdeasCopy.splice(randomIndex, 1);
 
   document.getElementById("dateResult").textContent = chosenDate;
 }
 
 function showOutingDate() {
-  let randomIndex = Math.floor(Math.random() * outingIdeas.length);
-  let chosenDate = outingIdeas[randomIndex];
+  if outingIdeasCopy.length == 0 {
+    outingIdeasCopy = outingIdeas;
+  }
+  
+  let randomIndex = Math.floor(Math.random() * outingIdeasCopy.length);
+  let chosenDate = outingIdeasCopy[randomIndex];
+  outingIdeasCopy.splice(randomIndex, 1);
+  
   document.getElementById("dateResult").textContent = chosenDate;
 }
